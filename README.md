@@ -91,7 +91,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 - Họ và tên: Vũ Đức Minh
 - Mã học viên: 2A202603673
 - Lớp: Track 1
-- Ngành đã chọn: <!-- Chọn đúng một: HR / tuyển dụng · Giáo dục / AI tutor · Y tế / symptom checker / health assistant · Mobility / autonomous driving · Media / news / social / political assistant · Content creator -->
+- Ngành đã chọn: Content creator
 
 | Mục | File |
 |---|---|
