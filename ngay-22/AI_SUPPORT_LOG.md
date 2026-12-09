@@ -1,7 +1,8 @@
 # Nhật ký hỗ trợ AI
 
-Ghi rõ việc AI làm, bạn làm và bạn đã kiểm lại thế nào. Không dùng AI thì thay bảng bằng dòng `Không dùng AI trong bài này.` Xem [hướng dẫn](../docs/07-submission.md#ai-log).
-
 | Việc | AI làm gì? | Bạn làm gì? | Đã kiểm lại và sửa thế nào? |
 |---|---|---|---|
-| <!-- Điền --> | | | |
+| Chuẩn bị và lập Industry Risk Snapshot | AI chạy kiểm tra môi trường, giải thích mức độ high stakes và hỗ trợ diễn đạt các rủi ro trong ngành sáng tạo nội dung. | Tôi chọn ngành Content creator, đưa ra các ví dụ về quảng cáo sai lệch, lộ thông tin riêng tư và tổn hại danh tiếng. Tôi yêu cầu ghi rõ trách nhiệm đính chính sau khi đăng. | Tôi loại ví dụ điều phối sự kiện vì lệch phạm vi và yêu cầu biên tập lại bảng để từng tác hại và từng mức rủi ro dễ phân biệt. |
+| Tìm và chọn hai case | AI tìm bài báo tiếng Anh và tiếng Việt, gợi ý các sự cố và đối chiếu những hậu quả được nguồn ghi nhận. | Tôi yêu cầu chọn case có hậu quả cụ thể và chốt Chicago Sun-Times cùng Kuak Skyride. Với vụ Malaysia, tôi chỉ ra chi tiết bà khách tin video vì có phóng viên. | AI đối chiếu chi tiết này với The Straits Times; bài ghi rõ đó là lời nhân viên khách sạn thuật lại. Tôi yêu cầu tập trung vào lý do người xem tin và hành động, thay vì suy đoán ý định của người tạo video. |
+| Bổ sung số liệu và viết Brief Case | AI soạn Brief Case, tìm số liệu về sách không tồn tại, điểm bài thảo luận Reddit, quãng đường chuyến đi và khảo sát TubStays. | Tôi yêu cầu tìm phản ứng trên mạng xã hội cho Case 1 và số liệu bối cảnh về người gặp thông tin AI sai cho Case 2. Tôi chỉ ra những câu giải thích thừa cần bỏ. | AI đối chiếu số liệu với nguồn tương ứng và sửa cách trình bày: điểm Reddit gắn với một bài thảo luận, còn tỷ lệ TubStays gắn với từng nhóm khảo sát tại Mỹ. |
+| Viết và rà soát Harm Map | AI soạn hai bảng, rút gọn phân tích theo góp ý và chạy script kiểm tra hình thức cho các file case. | Tôi yêu cầu tổng quát hóa hai bảng và bổ sung dẫn chứng ngoài vụ việc vào các trường 8–11 của Case 2. | Bản sửa giữ riêng hai người đã đi hơn 300 km và các tỷ lệ từ khảo sát TubStays. Xác suất người xem clip tin và lên đường được để ở mức chưa đủ dữ liệu. |
