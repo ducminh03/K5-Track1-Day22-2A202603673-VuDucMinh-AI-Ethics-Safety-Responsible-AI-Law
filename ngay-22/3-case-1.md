@@ -23,7 +23,13 @@
 | 5. Harm xảy ra là gì? | Độc giả nhận thông tin sai; tác giả bị gán tác phẩm không có thật; đơn vị xuất bản phải gỡ phụ san khỏi kho bản điện tử và hứng chịu dư luận, gây mất uy tín. [2] [3] |
 | 6. Harm lens | **Thông tin sai lệch:** Nội dung xuất bản khiến độc giả có thể hiểu sai về tác phẩm và tác giả. [2] |
 | 7. Severity | **Trung bình:** Thông tin sai đã phát hành và đơn vị xuất bản phải xử lý công khai. [2] [3] |
-| 8. Scale | **10 trong 15 tựa sách** trong danh sách không tồn tại. [2] |
-| 9. Probability | Chưa đủ dữ liệu để đánh giá |
-| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
-| 11. Vì sao? | Mức độ dựa trên hậu quả đã ghi nhận; phạm vi đo được trong danh sách sách. Thiếu dữ liệu theo dõi các nội dung tương tự để ước tính xác suất và tần suất. [2] [3] |
+| 8. Scale | **10 trong 15 tựa sách** của Chicago Sun-Times không tồn tại. [2] Trong một cuộc rà soát riêng trên khoảng **2,5 triệu bài y sinh**, Topaz và cộng sự phát hiện **4.046 trích dẫn không tồn tại trong 2.810 bài**. [6] |
+| 9. Probability | Trong nhóm bài y sinh được rà soát năm 2025, khoảng **1 trong 458 bài** có ít nhất một trích dẫn không tồn tại. Chưa đủ dữ liệu để đánh giá xác suất lỗi tương tự trong quy trình xuất bản của Chicago Sun-Times. [6] |
+| 10. Frequency | Trong tập bài y sinh được rà soát, tỷ lệ bài có trích dẫn không tồn tại tăng từ **1 trong 2.828 bài năm 2023** lên **1 trong 458 bài năm 2025** và **1 trong 277 bài trong bảy tuần đầu năm 2026**. [6] |
+| 11. Vì sao? | Nghiên cứu y sinh cho thấy trích dẫn không tồn tại có thể lọt vào bài đã công bố; nguồn gốc AI của từng trích dẫn chưa được xác định. [6] Trong hồ sơ pháp lý, hậu quả tài chính đã được ghi nhận: vụ *Mata v. Avianca* buộc hai luật sư và hãng luật liên đới nộp **5.000 USD tiền phạt** sau khi nộp và tiếp tục bảo vệ các án lệ do ChatGPT bịa; vụ *Lacey v. State Farm* buộc Ellis George và K&L Gates liên đới trả **31.100 USD cho phía bị đơn** và loại các bản đệ trình bổ sung. [7] [8] |
+
+**Nguồn đối chiếu ngoài case**
+
+- [6] Maxim Topaz và cộng sự, [Fabricated citations: an audit across 2.5 million biomedical papers](https://www.maxtopaz.com/citadel/original-study) · *The Lancet* · 09/05/2026.
+- [7] [Mata v. Avianca — Opinion and Order on Sanctions](https://www.nhd.uscourts.gov/sites/default/files/pdf/Mata-v-Avianca-sanctions-order.PDF#page=34) · Tòa án Liên bang quận Nam New York · 22/06/2023 · tr. 34.
+- [8] [Lacey v. State Farm — Order of Special Master Imposing Non-Monetary Sanctions and Awarding Costs](https://websitedc.s3.amazonaws.com/documents/Lacey_v._State_Farm_General_Insurances_Co._D._Cal._May_6_2025.pdf#page=10) · Hồ sơ tòa án liên bang quận Trung California · ký ngày 05/05/2025 · tr. 10.
