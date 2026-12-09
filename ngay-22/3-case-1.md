@@ -1,7 +1,5 @@
 # 3 · Case study 1 — Chicago Sun-Times đăng danh sách sách không có thật
 
-> Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
-
 ## Brief Case
 
 | Mục | Nội dung |
